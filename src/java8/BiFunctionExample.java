@@ -1,5 +1,9 @@
 package java8;
 
+import collections_util.EmployeeUtil;
+import entity.Employee;
+
+import java.util.Optional;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 
@@ -20,5 +24,6 @@ public class BiFunctionExample {
                             .andThen(toUpper)
                             .apply(10, 2);
         System.out.println(bifResult);
+
     }
 }

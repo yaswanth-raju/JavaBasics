@@ -1,4 +1,4 @@
-package java8.collections.list;
+package BasicApi.list;
 
 public class VectorPractice {
     public static void main(String[] args) {

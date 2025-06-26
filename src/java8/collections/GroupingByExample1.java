@@ -17,7 +17,7 @@ public class GroupingByExample1 {
         Employee emp7 = new Employee(7,90000, "appanna");
         List<Employee> list = Arrays.asList(emp,emp2,emp3,emp4,emp5,emp6,emp7);
 //        list.stream().sorted((e1,e2)->e2.getSalary().compareTo(e1.getSalary())).forEach(System.out::println);
-        list.stream().collect(Collectors.groupingBy(Employee::getSalary));
 
+        System.out.println(list.stream().collect(Collectors.groupingBy(Employee::getSalary)));
     }
 }

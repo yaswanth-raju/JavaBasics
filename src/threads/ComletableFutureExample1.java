@@ -24,5 +24,6 @@ public class ComletableFutureExample1 {
         future.get();
         System.out.println("completeable future end");
 
+
     }
 }

@@ -1,0 +1,24 @@
+1)Strict floating points irrespective of systems architectures will always return same result
+
+0.3f+0.2f
+2)import jdk.incubator.vector.FloatVector;
+
+public class VectorApi {
+    //Single instructions multiple operations
+
+    float[] arr={0.1f,0.2f,0.6f,1.2f};
+   vector=FloatVector.fromArray(FloatVector.spices_128,arr);
+   float result=vector.mul();
+}
+
+3)External functions :
+earlier JNI
+Create memory out side heap area
+
+
+4) MemorySegment.allocateNative(4);
+Memoryaccess.setInt() -> writes value in variable
+Memoryaccess.get() -> to get variable
+
+5)applets depricated
+6)Removed RMI activation java.rmi.activation ,security manaager depricated

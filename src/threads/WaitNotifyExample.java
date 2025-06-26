@@ -21,6 +21,7 @@ class SharedResource {
     public synchronized int consume() {
         while (!available) {
             try {
+//                System.out.println("Nothing to consume waiting for packet");
                 wait();
             } catch (InterruptedException e) {
                 Thread.currentThread().interrupt();
@@ -68,6 +69,7 @@ public class WaitNotifyExample {
         SharedResource resource = new SharedResource();
         Thread producerThread = new Thread(new Producer(resource));
         Thread consumerThread = new Thread(new Consumer(resource));
+
 
         producerThread.start();
         try {

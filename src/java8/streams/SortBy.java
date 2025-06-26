@@ -32,7 +32,7 @@ public class SortBy {
         List<Employee> outlist = employeeArrayList.stream()
                 .sorted((e2, e1) -> e1.getSalary().compareTo(e2.getSalary()))
                 .peek(System.out::print)
-                .collect(Collectors.toList());
+                .toList();
 
     }
 

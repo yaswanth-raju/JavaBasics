@@ -8,7 +8,6 @@ import java.util.stream.IntStream;
 public class CompareStringsInList {
     public static void main(String[] args) {
         List<String> list = Arrays.asList("apple", "banana", "cherry", "dates", "banana");
-        list.add("dsds");
         List<String> duplicates = IntStream.range(0, list.size())
                 .boxed()    //Converts the primitive int stream to a stream of Integer objects.
                 .flatMap(i -> IntStream.range(i + 1, list.size())

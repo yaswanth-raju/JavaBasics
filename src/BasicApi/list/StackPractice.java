@@ -1,4 +1,4 @@
-package java8.collections.list;
+package BasicApi.list;
 
 import java.util.Stack;
 import java.util.stream.Collectors;

@@ -4,7 +4,8 @@ public class StringFeatures {
     public static void main(String[] args) {
 //        stringToLines();
 //        repeatStr();
-        stripAll();
+//        stripAll();
+        isBlankVSEmpty();
     }
 
     static void isBlankVSEmpty() {
