@@ -7,10 +7,11 @@ public class StringImmutable {
         String str="abcd".substring(0,3);   //hash code entries in pool ,heap memory
 //
         String str2="abc";
+        String str3="abc";
 
 //        String str=new String("abc");
 //        String str2=new String("abc");
-        System.out.println(System.identityHashCode(str)+"=="+System.identityHashCode(str2));
+        System.out.println(System.identityHashCode(str3)+"=="+System.identityHashCode(str2));
 
         String idhash = Integer.toHexString(System.identityHashCode(str));
         System.out.println("current hash code str >> "+idhash);

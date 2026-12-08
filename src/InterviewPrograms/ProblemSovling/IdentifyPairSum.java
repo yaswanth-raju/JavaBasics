@@ -10,7 +10,7 @@ Pair found: (3, -3)
 * */
 public class IdentifyPairSum {
     public static void main(String[] args) {
-        int[] arr = IntStream.of(-1, -2, -3, 0, 1, 2, 3).toArray();
+        int[] arr = IntStream.of(-1, -2, -3, 0, 1, 2, 3,-4,-3).toArray();
         int targetSum = 0; // Define the target sum
 
         // Find pairs that sum to the target value

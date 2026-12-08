@@ -49,7 +49,6 @@ public class Employee  implements Comparable<Employee>{
 
     @Override
     public int compareTo(Employee employee) {
-
-        return this.getName().compareToIgnoreCase(employee.getName());
+        return this.getName().toLowerCase().compareTo(employee.getName().toLowerCase());
     }
 }

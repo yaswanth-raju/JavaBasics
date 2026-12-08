@@ -3,6 +3,7 @@ package InterviewPrograms.stringProblems;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.function.Function;
+import java.util.regex.MatchResult;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
@@ -22,7 +23,7 @@ public class CountRepeatedWordCount {
         return Pattern.compile(Pattern.quote(expectedChar))
                 .matcher(str)
                 .results()
-                .map(matchResult -> matchResult.group())
+                .map(MatchResult::group)
                 .collect(Collectors.toList());
     }
 }

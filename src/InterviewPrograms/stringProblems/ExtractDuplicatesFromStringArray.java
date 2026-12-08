@@ -7,19 +7,37 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 
-public class  ExtractDuplicatesFromStringArray {
+public class ExtractDuplicatesFromStringArray {
     public static void main(String[] args) {
-        List<String> list = Arrays.asList("abca", "abaa", "abbo");
-//        list.stream().findFirst().get().chars().mapToObj(obj-> (char) obj).collect(Collectors.toMap(Function.identity(),Collectors.counting()));
+        List<String> list = Arrays.asList("abbca", "abbaa", "abbo");
+
+        int minLen = list.stream()
+                .mapToInt(String::length)
+                .min()
+                .orElse(0);
+
+        String prefix2 = IntStream.range(0, minLen)
+                .filter(i ->
+                        list.stream()
+                                .map(s -> s.charAt(i))
+                                .distinct()
+                                .count() == 1)
+                .mapToObj(i -> String.valueOf(list.get(0).charAt(i)))
+                .collect(Collectors.joining());
+
+        System.out.println(prefix2);
 
 
-        Map<String, List<String>> map = list.stream().collect(Collectors.groupingBy(obj -> {
-            return obj.substring(0, 2);
-        }));
+        String prefix = list.stream().reduce((s1, s2) -> {
+            int i = 0;
+            while (i < Math.min(s1.length(), s2.length())
+                    && s1.charAt(i) == s2.charAt(i)) {
+                i++;
+            }
+            return s1.substring(0, i);
+        }).orElse("");
 
-
-        System.out.println(map);
-
+        System.out.println(prefix);
 
         System.out.println(IntStream.of(1,3,4,5)
                 .reduce((a,b)->a+b).getAsInt());

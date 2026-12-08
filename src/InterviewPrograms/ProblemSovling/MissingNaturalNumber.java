@@ -5,7 +5,7 @@ package InterviewPrograms.ProblemSovling;
 * */
 public class MissingNaturalNumber {
     public static void main(String[] args) {
-        int[] arr = {3, 0, 1}; // Example array
+        int[] arr = {3, 0, 2,1,4,6}; // Example array
         int missingNumber = findMissingNumber(arr);
         System.out.println("The missing number is: " + missingNumber);
     }

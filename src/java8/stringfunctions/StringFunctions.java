@@ -15,6 +15,5 @@ public class StringFunctions {
         System.out.println(str.toCharArray()[0]);
         System.out.println(str.lines());
 
-
     }
 }

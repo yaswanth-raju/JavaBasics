@@ -1,0 +1,13 @@
+Map<String, Integer> map = new HashMap<>();
+
+// Executes always
+map.compute("Java", (k, v) -> v == null ? 1 : v + 1);
+
+// Executes only if key is absent
+map.computeIfAbsent("Python", k -> 1);
+
+// Executes only if key is present
+map.computeIfPresent("Java", (k, v) -> v + 1);
+
+// Best for counters
+map.merge("Java", 1, Integer::sum);

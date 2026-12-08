@@ -6,6 +6,24 @@ import java.util.stream.Collectors;
 public class IsAllCharsExistsinOtherStr {
     public static void main(String[] args) {
         try {
+//            String fileData = "abc bcsa abc sdfsd abc asdsdr";
+//            List<String> list = Arrays.asList(fileData.split(" "));
+//            Map<String, Integer> mymap = new HashMap<>();
+//            String maxRepeatedStr = "";
+//            Integer repeatcount = 0;
+//            for (String str : list) {
+//                if (mymap.containsKey(str)) {
+//                    mymap.put(str, mymap.get(str) + 1);
+//                } else {
+//                    mymap.put(str, 1);
+//                }
+//                if (mymap.get(str) > repeatcount) {
+//                    repeatcount = mymap.get(str);
+//                    maxRepeatedStr=str;
+//                }
+//            }
+//            System.out.println("repeated str = "+maxRepeatedStr);
+
             String str1="dog";
             List<String> str1arr = Arrays.asList(str1.split(""));
             String str2="good";
@@ -19,15 +37,4 @@ public class IsAllCharsExistsinOtherStr {
         }
 
     }
-        public static void charMatch() {
-            String str1 = "dog";
-            String str2 = "good";
-
-            boolean allFound = str1.chars()
-                    .mapToObj(c -> (char) c)
-                    .allMatch(ch -> str2.indexOf(ch) != -1);
-
-            System.out.println("All characters of str1 found in str2? " + allFound);
-        }
-
 }
